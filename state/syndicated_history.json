@@ -701,7 +701,16 @@
         "mastodon": true
       },
       "timestamp": "2026-12-03T17:45:56.949778+00:00"
+    },
+    "https://aviperera.com/?p=4822": {
+      "title": "Be Ready: Britain Is Preparing for War and Telling Households It Is About Storms",
+      "link": "https://aviperera.com/be-ready-britain-preparing-for-war-storms/",
+      "platforms": {
+        "bluesky": true,
+        "mastodon": true
+      },
+      "timestamp": "2026-12-04T12:39:58.854083+00:00"
     }
   },
-  "last_run": "2026-12-03T17:45:58.457121+00:00"
+  "last_run": "2026-12-04T12:40:01.940614+00:00"
 }
