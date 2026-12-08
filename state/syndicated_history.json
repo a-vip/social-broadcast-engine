@@ -710,7 +710,16 @@
         "mastodon": true
       },
       "timestamp": "2026-12-04T12:39:58.854083+00:00"
+    },
+    "https://aviperera.com/?p=4943": {
+      "title": "The First Review Conference of the TPNW (2026): Outcomes, AI–Nuclear Risks, and the Architecture of Nuclear Justice",
+      "link": "https://aviperera.com/tpnw-first-review-conference-2026-analysis/",
+      "platforms": {
+        "bluesky": true,
+        "mastodon": true
+      },
+      "timestamp": "2026-12-08T09:34:03.367511+00:00"
     }
   },
-  "last_run": "2026-12-07T21:19:24.357471+00:00"
+  "last_run": "2026-12-08T09:34:04.636481+00:00"
 }
