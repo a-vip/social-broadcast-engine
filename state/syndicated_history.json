@@ -728,7 +728,16 @@
         "mastodon": true
       },
       "timestamp": "2026-12-10T12:41:06.240796+00:00"
+    },
+    "https://aviperera.com/?p=4792": {
+      "title": "Google Antigravity Review: A Daily User’s Verdict on the Agent-First IDE, 2.0 and the CLI",
+      "link": "https://aviperera.com/google-antigravity-review/",
+      "platforms": {
+        "bluesky": true,
+        "mastodon": true
+      },
+      "timestamp": "2026-12-11T07:54:00.814248+00:00"
     }
   },
-  "last_run": "2026-12-10T12:41:07.561083+00:00"
+  "last_run": "2026-12-11T07:54:01.719498+00:00"
 }
