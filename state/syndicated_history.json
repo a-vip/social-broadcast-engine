@@ -737,7 +737,16 @@
         "mastodon": true
       },
       "timestamp": "2026-12-11T07:54:00.814248+00:00"
+    },
+    "https://aviperera.com/?p=4959": {
+      "title": "IDF Gospel (Habsora)",
+      "link": "https://aviperera.com/gospel-habsora/",
+      "platforms": {
+        "bluesky": true,
+        "mastodon": true
+      },
+      "timestamp": "2026-12-12T23:38:28.085603+00:00"
     }
   },
-  "last_run": "2026-12-12T01:04:36.558673+00:00"
+  "last_run": "2026-12-12T23:38:29.094289+00:00"
 }
