@@ -746,7 +746,16 @@
         "mastodon": true
       },
       "timestamp": "2026-12-12T23:38:28.085603+00:00"
+    },
+    "https://aviperera.com/?p=4971": {
+      "title": "IDF Where’s Daddy?",
+      "link": "https://aviperera.com/wheres-daddy/",
+      "platforms": {
+        "bluesky": true,
+        "mastodon": true
+      },
+      "timestamp": "2026-12-16T03:24:39.276467+00:00"
     }
   },
-  "last_run": "2026-12-15T04:23:26.232045+00:00"
+  "last_run": "2026-12-16T03:24:40.156368+00:00"
 }
