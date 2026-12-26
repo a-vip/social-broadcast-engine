@@ -755,7 +755,16 @@
         "mastodon": true
       },
       "timestamp": "2026-12-16T03:24:39.276467+00:00"
+    },
+    "https://aviperera.com/?p=4985": {
+      "title": "Google Suddenly Cancelled My 5 TB AI Pro Plan (and Refunded It): What’s Happening and How to Protect Your Files",
+      "link": "https://aviperera.com/google-suddenly-cancelled-my-5-tb-ai-pro-plan-and-refunded-it-whats-happening-and-how-to-protect-your-files/",
+      "platforms": {
+        "bluesky": true,
+        "mastodon": true
+      },
+      "timestamp": "2026-12-26T19:53:35.602808+00:00"
     }
   },
-  "last_run": "2026-12-26T14:38:11.243347+00:00"
+  "last_run": "2026-12-26T19:53:38.056616+00:00"
 }
