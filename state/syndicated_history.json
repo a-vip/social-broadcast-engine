@@ -764,7 +764,16 @@
         "mastodon": true
       },
       "timestamp": "2026-12-26T19:53:35.602808+00:00"
+    },
+    "https://aviperera.com/?p=4996": {
+      "title": "The US Attack on Cuba Is Illegal, and Washington Has Proved Nothing",
+      "link": "https://aviperera.com/us-strikes-cuba-illegal/",
+      "platforms": {
+        "bluesky": true,
+        "mastodon": true
+      },
+      "timestamp": "2027-01-02T15:00:14.292060+00:00"
     }
   },
-  "last_run": "2027-01-01T16:18:35.742469+00:00"
+  "last_run": "2027-01-02T15:00:17.835804+00:00"
 }
